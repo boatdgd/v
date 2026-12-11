@@ -1,5 +1,5 @@
 {
-    "name": "v",
+    "name": "https://github.com/kittensandcode/connect4-microbit",
     "description": "",
     "dependencies": {
         "core": "*",
